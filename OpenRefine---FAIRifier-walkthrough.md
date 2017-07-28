@@ -66,5 +66,14 @@ _Note: If at any point you are unhappy about any operations, you can undo them b
 1. Now use the “Reconcile” function on the #CHROM column and select the service called “NCIT small”. Accept the defaults and proceed through the reconciliation steps.
 1. In each #CHROM cell, OpenRefine will show the best matching concepts. Accept the using the single or double check-marks. Or accept all with the option “Reconcile -> Action -> Match each cell to best candidate”
 
+### Now that the #CHROM column has been reconciled, the can use the Chromosome URLs in our Skeleton
+1. Go back to “Edit skeleton”
+1. Add a triple to express “the variant is located on chromosome ...” . Find an existing predicate (Bioportal, OLS) or define your own URL.
+1. For the object of the triple select “Use custom expression..” and add the expression that returns the reconciled URL:
+1. Cell.recon.match.id
+1. Finally check the triples in Preview and save the skeleton.
+
+In the main screen use the “Export” button to export RDF for all the variants.
+
 
 
