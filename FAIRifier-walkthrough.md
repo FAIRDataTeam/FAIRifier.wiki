@@ -1,5 +1,7 @@
-# Resources
+## Resources
 * The FAIR data principles [paper](https://www.nature.com/articles/sdata201618) (see box 2)
+
+## FAIRifier walkthrough
 
 [OpenRefine](http://openrefine.org) is a data wrangling tool “for working with messy data”, originally developed by Google. OpenRefine can be extended with plugins: e.g. the “RDF plugin” allows users to map the OpenRefine tabular model to any type of RDF model. The combination of OpenRefine and RDF plugin functionality almost makes it a data “FAIRifier”.
 
