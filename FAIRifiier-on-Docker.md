@@ -1,6 +1,6 @@
 If you want to run the FAIRifier without bothering about whats under the hood we recommend you use the docker builds on docker hub (this list might grow):
 
-* dtlfair/fairifier:latest
+* [dtlfair/fairifier:latest](https://hub.docker.com/r/dtlfair/fairifier/)
 
 This docker image runs the fairifier on port 80 of the docker assigned ip.
 To add configuration for virtuoso or FTP resources create the following file:
