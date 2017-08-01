@@ -5,11 +5,6 @@ Dependencies:
 
 Building
 ========
-install depedencies (assuming Java 8 is installed)
-
-```
-sudo apt-get install ant
-```
 
 download the git repository
 ```
