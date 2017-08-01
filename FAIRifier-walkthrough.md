@@ -3,7 +3,7 @@
 
 ## FAIRifier walkthrough
 
-[OpenRefine](http://openrefine.org) is a data wrangling tool “for working with messy data”, originally developed by Google. OpenRefine can be extended with plugins: e.g. the “RDF plugin” allows users to map the OpenRefine tabular model to any type of RDF model. The combination of OpenRefine and RDF plugin functionality almost makes it a data “FAIRifier”.
+[OpenRefine](http://openrefine.org) is a data wrangling tool “for working with messy data”, originally developed by Google. OpenRefine can be extended with plugins: e.g. the “RDF plugin” allows users to map the OpenRefine tabular model to any type of RDF model. 
 
 In this walkthrough we will take a dataset that represents a number of genetic variants in human and take some initial steps to make this dataset more FAIR. The source data is represented as VCF (format specification [here](https://samtools.github.io/hts-specs/VCFv4.1.pdf)).
 
