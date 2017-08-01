@@ -1,6 +1,6 @@
 Because the FAIRifier is based on OpenRefine it has all the functionalities of 
 OpenRefine. The main added functionality is to add the FAIRified data as RDF to 
-a data resource (FTP or virtuoso triple store - more to be added later). 
+a data resource ([FTP](https://nl.wikipedia.org/wiki/File_Transfer_Protocol) or [virtuoso](https://virtuoso.openlinksw.com/) - more to be added later). 
 This allows the user to push FAIR data to a resource and metadata to a FAIRDataPoint(FDP)
 with one application. The forms used to specify the metadata are the same as the [metadata editor](https://github.com/DTL-FAIRData/FAIR-metadata-editor/tree/develop).
 To access this new function first prepare the dataset to contain the RDF you want.
