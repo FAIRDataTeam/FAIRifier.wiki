@@ -1,0 +1,1 @@
+The FAIRifier is based on Openrefine with the RDF extension
