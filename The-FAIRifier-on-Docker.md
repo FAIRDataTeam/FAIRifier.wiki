@@ -1,4 +1,4 @@
-If you want to run the FAIRifier without bothering about whats under the hood we recommend you use the docker builds on docker hub (this list might grow):
+If you want to run the FAIRifier without having to install and build it we recommend you use the docker builds on docker hub (this list might grow):
 
 * [dtlfair/fairifier:latest](https://hub.docker.com/r/dtlfair/fairifier/)
 
