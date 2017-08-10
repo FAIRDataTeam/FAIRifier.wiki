@@ -1,4 +1,4 @@
-# What is FAIR
+### What is FAIR
 The FAIRifier is a tool to make messy data FAIR.
 FAIR stands for Findable, Accessable, Interoperable, Reusable.
 To summarize:
@@ -8,13 +8,13 @@ To summarize:
 * Reusable means that metadata contains specification about who and what can reuse it. 
 * For more information about FAIR [click here](https://www.dtls.nl/fair-data/).
 
-# The implementation of FAIR
+### The implementation of FAIR
 The infrastructure consists of three core elements. The FAIR search engine, which indexes all the data in the network. 
 The FAIR Data Point(FDP), which contains the data every institution should host one or more FDP's. The FAIRifier is meant to convert any data
 for a interoperable resource this can be put on a FDP within the FAIRifier.
 
 
-# The FAIRifier
+### The FAIRifier
 The FAIRifier is based on Openrefine with the rdf-plugin added. Theres a extra option which enables the user
 to PUSH their FAIR data to an [FDP(FAIR Data Point)](https://github.com/DTL-FAIRData/FAIRDataPoint).  
 
