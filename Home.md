@@ -16,5 +16,5 @@ The FAIRifier is based on Openrefine with the RDF-plugin added. There is an extr
 to PUSH their FAIR data to an [FDP(FAIR Data Point)](https://github.com/DTL-FAIRData/FAIRDataPoint).  
 
 The FAIRifier is developed at [The Dutch tech center for life sciences(DTL)](https://www.dtls.nl/)(the Dutch Tech Center for life sciences).  
-DTLs' mission is to establish an interconnected research infrastructure that enables cross-disciplinary life science research in national 
+DTL's mission is to establish an interconnected research infrastructure that enables cross-disciplinary life science research in national 
 and international collaboration in a cost-effective manner.
