@@ -5,7 +5,7 @@ To summarize:
 * Findable means the data has clearly described metadata, which makes it possible to find the data with a search engine.
 * Accessible means that the accessibility of the data is described in the metadata.
 * Inter operable means it should be able to connect to other data, for example linked data technology.
-* Reusable means that metadata contains specification about who and what can reuse it. 
+* Reusable means that metadata contains specifications about who and what can reuse it. 
 * For more information about FAIR [click here](https://www.dtls.nl/fair-data/).
 
 ### The implementation of FAIR
