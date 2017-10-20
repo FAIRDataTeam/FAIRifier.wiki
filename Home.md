@@ -10,7 +10,7 @@ To summarize:
 
 ### The implementation of FAIR
 The infrastructure consists of three core elements; the FAIR search engine, which indexes all the data in the network,
-The FAIR Data Point(FDP), which contains the data every institution should host one or more FDP's, The FAIRifier is meant to convert any data
+The FAIR Data Point(FDP); which contains the data every institution should host one or more FDP's and the FAIRifier is meant to convert any data
 for a inter operable resource this can be put on a FDP within the FAIRifier.
 
 
