@@ -15,7 +15,7 @@ for a interoperable resource this can be put on a FDP within the FAIRifier.
 
 
 ### The FAIRifier
-The FAIRifier is based on Openrefine with the rdf-plugin added. Theres a extra option which enables the user
+The FAIRifier is based on Openrefine with the RDF-plugin added. Theres a extra option which enables the user
 to PUSH their FAIR data to an [FDP(FAIR Data Point)](https://github.com/DTL-FAIRData/FAIRDataPoint).  
 
 The FAIRifier is developed at [The Dutch tech centre for life sciences(DTL)](https://www.dtls.nl/)(the Dutch Tech Centre for life sciences).  
