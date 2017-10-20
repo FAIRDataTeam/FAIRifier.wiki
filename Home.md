@@ -9,10 +9,7 @@ To summarize:
 * For more information about FAIR [click here](https://www.dtls.nl/fair-data/).
 
 ### The implementation of FAIR
-The infrastructure consists of three core elements; the FAIR search engine, which indexes all the data in the network,
-The FAIR Data Point(FDP); which contains the data (every institution should host one or more FDP's) and the FAIRifier is meant to convert any data
-for a inter operable resource. This can be put on a FDP from within the FAIRifier.
-
+The infrastructure consists of three core elements: the FAIR search engine, which indexes all of the data in the network; the FAIR Data Point(FDP), which contains the data (every institution should host one or more FDP's), and the FAIRifier, which is meant to convert any data for an inter operable resource. This can be put on an FDP from within the FAIRifier.
 
 ### The FAIRifier
 The FAIRifier is based on Openrefine with the RDF-plugin added. There is an extra option which enables the user
