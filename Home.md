@@ -1,6 +1,6 @@
 ### What is FAIR
 The FAIRifier is a tool to make messy data FAIR.
-FAIR stands for Find-able, Accessible, Inter operable, Reusable.
+FAIR stands for Findable, Accessible, Inter operable, Reusable.
 To summarize:
 * Findable means the data has clearly described metadata, which makes it possible to find the data with a search engine.
 * Accessible means that the accessibility of the data is described in the metadata.
