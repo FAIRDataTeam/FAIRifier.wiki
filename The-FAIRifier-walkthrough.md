@@ -64,10 +64,7 @@ _Note: If at any point you are unhappy about any operations, you can undo them b
 1. A search in  [Bioportal](http://bioportal.bioontology.org/) for “chromosome 1” finds (among others) the NCIT. Open the NCIT result.
 1. We can see that NCIT defines concepts for each human chromosome. However, note that the Chromosome URLs end with some code, so prepending a URL like in the case of ID will not work.
 1. OpenRefine offers a function called “Reconciliation” to map column values to ontological terms. However, the #CHROM column contains too little information for the reconciliation to work.
-1. Therefore prepend the cells of #CHROM with the string “Chromosome ” using the “Edit cells -> Transform” option. Type the expression below in the transformation editor (select the language: Python/Jython):
-```
-return "Chromosome " + value
-```
+1. Therefore prepend the cells of #CHROM with the string “Chromosome ” using the “Edit cells -> Transform” option.
 1. Now use the “Reconcile” function on the #CHROM column and select the service called “NCIT small”. Accept the defaults and proceed through the reconciliation steps.
 1. In each #CHROM cell, OpenRefine will show the best matching concepts. Accept the using the single or double check-marks. Or accept all with the option “Reconcile -> Action -> Match each cell to best candidate”
 
