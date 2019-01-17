@@ -25,7 +25,7 @@ An easier way to answer this question is to use the built-in facet browsing.
 In the VCF format each line represents a single variant. Let’s assume for the moment a variant-centric model. In this case the first step in our semantic model could be to assert our data contains variants:
 
 1. Look for an ontology that defines “variant” in [Bioportal](http://bioportal.bioontology.org/) and copy the URL for the class variant
-1. Now open the RDF plugin options (top right) and select “Edit Semantic Model...”. A default (empty) skeleton is shown.
+1. Now open the RDF plugin options (top right) and select “Edit Semantic Model”. A default (empty) skeleton is shown.
 1. Select “add RDF type” and paste the “variant” class URL to indicate each row represents a thing of type variant.
 1. Next select the “Preview” tab to see which triples we just defined.
 1. Note the automatically generated subject URLs for the variants. In order to make sure our URL is unique ([principle F1](http://www.nature.com/articles/sdata201618)), use the “edit Base URI” option to change the BaseURI to a domain that you own (e.g. http://mysite.org/mydata/myvariants).
@@ -49,11 +49,12 @@ return "http://identifiers.org/dbsnp/" + value
 Select the option “On error: set to blank” and press OK.
 
 ### We can now use these URLs to extend our Skeleton
-1. Go back to “Edit skeleton”
-1. First use the option “add prefix” and add “dc”. The URL for the Dublin Core ontology will be automatically filled in.
-1. Next select the “property?” that links the row URI to ID, or (if it’s not visible), just select “add property”.
-1. Start typing “identifier” and the autocomplete will suggest **dc:identifier**
-1. Complete the triple by clicking on the object. Select “Use content from cell.. ID” “The cell's content is used.. as URI”
+1. Go back to "Edit Semantic Model"
+1. Select the option "add prefix" and add "dc". The URL for the Dublin Core ontology will be automatically filled in.
+1. Next select the "property?" that links the row URI to ID, or (if it’s not visible), just select "add property".
+1. Start typing "identifier" and the autocomplete will suggest **dc:identifier**
+1. Complete the triple by clicking on the object part, indicated by the "Configure?" button, which will open the "RDF Node" dialog box.
+1. Inside the dialog box, select the "ID" option on the "Use content from cell..." section and select the "as URI" option on the "The cell's content is used..." section. Click the "OK" button to finish.
 1. Go to the preview and see the newly generated triples.
 1. Save the skeleton and return to the main screen.
 
@@ -63,7 +64,10 @@ _Note: If at any point you are unhappy about any operations, you can undo them b
 1. A search in  [Bioportal](http://bioportal.bioontology.org/) for “chromosome 1” finds (among others) the NCIT. Open the NCIT result.
 1. We can see that NCIT defines concepts for each human chromosome. However, note that the Chromosome URLs end with some code, so prepending a URL like in the case of ID will not work.
 1. OpenRefine offers a function called “Reconciliation” to map column values to ontological terms. However, the #CHROM column contains too little information for the reconciliation to work.
-1. Therefore prepend the cells of #CHROM with the string “Chromosome ” using the “Edit cells -> Transform” option.
+1. Therefore prepend the cells of #CHROM with the string “Chromosome ” using the “Edit cells -> Transform” option. Type the expression below in the transformation editor (select the language: Python/Jython):
+```
+return "Chromosome " + value
+```
 1. Now use the “Reconcile” function on the #CHROM column and select the service called “NCIT small”. Accept the defaults and proceed through the reconciliation steps.
 1. In each #CHROM cell, OpenRefine will show the best matching concepts. Accept the using the single or double check-marks. Or accept all with the option “Reconcile -> Action -> Match each cell to best candidate”
 
