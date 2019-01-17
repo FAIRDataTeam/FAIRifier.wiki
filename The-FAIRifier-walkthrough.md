@@ -25,7 +25,7 @@ An easier way to answer this question is to use the built-in facet browsing.
 In the VCF format each line represents a single variant. Let’s assume for the moment a variant-centric model. In this case the first step in our semantic model could be to assert our data contains variants:
 
 1. Look for an ontology that defines “variant” in [Bioportal](http://bioportal.bioontology.org/) and copy the URL for the class variant
-1. Now open the RDF plugin options (top right) and select “Edit RDF skeleton”. A default (empty) skeleton is shown.
+1. Now open the RDF plugin options (top right) and select “Edit Semantic Model...”. A default (empty) skeleton is shown.
 1. Select “add RDF type” and paste the “variant” class URL to indicate each row represents a thing of type variant.
 1. Next select the “Preview” tab to see which triples we just defined.
 1. Note the automatically generated subject URLs for the variants. In order to make sure our URL is unique ([principle F1](http://www.nature.com/articles/sdata201618)), use the “edit Base URI” option to change the BaseURI to a domain that you own (e.g. http://mysite.org/mydata/myvariants).
